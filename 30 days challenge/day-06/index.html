@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="#" method="post">
+        <fieldset>
+            <legend>Student details</legend>
+            <label for="full name">Full Name</label>
+            <input type="text" id="full name" name="fullname" required placeholder="Enter your full name">
+            <br><br>
+            <label for="email" >Email &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label>
+            <input type="email" size="24px" id="email" name="email" required placeholder="Enter your Email"><br><br>
+            <label for="password">Password&nbsp;</label>
+            <input type="password" name="password" id="password" placeholder="input password" minlength="8" maxlength="16" required><br><br>
+            <label for="date">Date of birth</label>
+            <input type="date" name="date" id="date" required><br><br>
+            <label for="gender">Gender:</label>
+            <input type="radio" name="gender" id="male" required>
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" required>
+            <label for="female">Female</label>
+        </fieldset><br><br>
+        <fieldset>
+            <legend>Additional Information</legend>
+            <label for="course">Course</label>
+            <select name="course" id="course">
+                <option value="">select course</option>
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="JAVASCRIPT">JAVASCRIPT</option>
+            </select>
+            <br><br>
+            <label for="interests">Select Your Interests:</label><br>
+            <input type="checkbox" id="football" name="interests">
+            <label for="football">Football</label>
+            <input type="checkbox" id="HTML" name="interests">
+            <label for="HTML">HTML</label>
+            <input type="checkbox" name="interests" id="party">
+            <label for="party">Christmas Parties</label>
+            <input type="checkbox" id="dance" name="interests">
+            <label for="dance">Dancing</label><br><br>
+            <label for="info">Say More:</label><br>
+            <textarea name="more" id="info" placeholder="Say More About Interests" ></textarea><br><br>
+            <button type="submit">Submit Form</button>
+            <button type="reset">Clear Form</button>
+        </fieldset>
+
+    </form>
+</body>
+</html>
