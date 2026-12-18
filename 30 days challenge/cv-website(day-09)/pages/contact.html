@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta  name="description" content="The page where you can get to find my contact details">
+    <meta name="author" content="A TS Academy Student">
+    <link rel="icon" href="../images/favicon.jpg">
+    <title>Contact Me</title>
+</head>
+<body>
+    <header>
+        <figure>
+            <img src="../images/profile1.jpg" alt="A photo of Adeola Adesina" height="140" width="130">
+            <figcaption>Aspiring web-developer|TS Academy Student</figcaption>
+        </figure>
+        <h1>ADESINA ADEOLA</h1>
+        <nav>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="contact.html">Contact Me</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <!--Direct contact and profiles-->
+        <section>
+            <h2>Get in touch</h2>
+            <p>I am currently channeling my focus to learning and studying, but very much open to <strong>beginner internships, mentorship and collaborative coding projects.</strong></p>
+            <p>Feel free to reach out to me directly, or send a message down below!</p>
+
+            <address>
+                <ul>
+                    <li><strong>Location:</strong> Lagos, Nigeria</li>
+                    <li><strong>Email:</strong> <a href="mailto:adeola.adesina@example.com">My Email</a></li>
+                    <li><strong>GitHub: </strong><a href="https://github.com" target="_blank" rel="noreferrer noopener">Github.com</a></li>
+                </ul>
+            </address>
+        </section>
+        <hr>
+        <!--Contact Form-->
+        <section>
+            <h2>Send a Message</h2>
+            <form action="#" method="post">
+                 <fieldset>
+                    <legend>Your Details &amp; Message</legend>
+                    <p>
+                        <label for="full-name">Full Name:</label><br>
+                        <input type="text" id="full-name" name="full_name" placeholder="Enter your name" required>
+                    </p>
+                    <p>
+                        <label for="email">Email Address:</label><br>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                    </p>
+                    <p>
+                        <label for="reason">Reason for Reaching Out:</label><br>
+                        <select name="reason" id="reason">
+                            <option value="internship">Internship Opportunity</option>
+                            <option value="mentorship">Mentorship / Guidance</option>
+                            <option value="collaboration">Project Collaboration</option>
+                            <option value="other">General Inquiry</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="message">Message:</label><br>
+                        <textarea id="message" name="message" rows="5" cols="35" placeholder="Write your message here..." required></textarea>
+                    </p>
+                    <button type="submit">Send Message</button>
+                    <button type="reset">Clear Form</button>
+                    </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <hr>
+        <p>&copy; 2026 Adeola Adesina. Built with semantic HTML at TS Academy. 
+            <a href="#top">Back to top &uarr;</a>
+        </p>
+    </footer>
+</body>
+</html>
