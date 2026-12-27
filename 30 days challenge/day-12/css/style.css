@@ -1,0 +1,75 @@
+body{
+    background: radial-gradient(circle, #e6e6ff 0%, #d2d2f5 100%);
+    color: #330C2F;
+    font-family:  "Roboto Condensed", sans-serif;
+    line-height: 1.6;
+    letter-spacing: normal;
+}
+main{
+    background-color: white;
+    padding: 20px;
+}
+h1{
+    text-align: center;
+    font-size: 3rem;
+}
+h2{
+    font-size: 1.9rem;
+    border-bottom: 2px solid  #7371FC;
+}
+p, li{
+    font-size: 1.18rem;
+}
+h1, h2{
+    color: #7067CF;
+    font-family: "Oswald", sans-serif;
+}
+nav li{
+    list-style-type: none;
+    text-transform: capitalize;
+}
+a{
+    text-decoration: none;
+    color: #5855E8;
+}
+mark{
+    background-color: #5855E8;
+    color: white;
+    padding: 2px 6px;
+}
+p{
+    max-width: 120ch;
+}
+hr{
+    border: 0px solid whitesmoke;
+}
+#main-title {
+    background-image: url("../images/hero-bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 30px 20px;
+}
+
+section {
+    padding: 15px 20px;
+    margin-bottom: 15px;
+}
+.bio, .tab, .field {
+    background-color: #F4F3FF;
+}
+.skills {
+    background-color: #FFFFFF;
+}
+.project, .achieve {
+    background-color: #EFEFFF;
+}
+.goals {
+    background-color: #FFFFFF;
+}
+.embed, .profile {
+    background-color: #F4F3FF; 
+}
+iframe{
+    max-width: 100%;
+}
