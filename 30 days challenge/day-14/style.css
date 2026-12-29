@@ -1,0 +1,78 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    height: 220vh;
+}
+.parent{
+    position: relative;
+    max-width: 100%;
+    width: min(90%, 400px);
+    min-height: 500px;
+    background-color: aqua;
+    margin: 4rem auto;
+    padding: 12px;
+}
+.box{
+    background-color: blue;
+    width: 100px;
+    height: 95px;
+    position: relative;
+    top: 20px;
+    left: 14px;
+    bottom: 24px;
+}
+.card {
+    margin: 3rem;
+    position: relative;
+    width: 320px;
+    min-height: 200px;
+    padding: 24px;
+    background-color: #f0f8ff;
+    border-radius: 12px;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #5855E8;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+header{
+     position: sticky;
+    top: 0;
+    z-index: 100;
+}
+nav ul{
+    background-color: #f0f8ff;
+    padding: 6px;
+    text-align: center;
+}
+nav li{
+    display: inline;
+    text-align: center;
+}
+a{
+    text-decoration: none;
+}
+.footer{
+    padding: 6px;
+    font-size: 22px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+.foot{
+    background-color: rgb(83, 165, 237);
+    padding: 4px;
+}
+.foot:hover{
+    background-color: rgb(37, 12, 201);
+    cursor: pointer;
+}
